@@ -1,0 +1,16 @@
+[project]
+name = "tokensynth-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "tokensynth>=0.0.4",
+    "torchaudio>=2.5,<2.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+]
