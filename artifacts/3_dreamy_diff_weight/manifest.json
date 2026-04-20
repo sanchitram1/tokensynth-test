@@ -1,0 +1,50 @@
+{
+  "run_id": "3_dreamy_diff_weight",
+  "reference_audio": "/Users/sanch/workspace/tokensynth-test/media/reference_bass.wav",
+  "reference_midi": "/Users/sanch/workspace/tokensynth-test/media/bass_midi.mid",
+  "prompt": "dreamy, spacy synth",
+  "flags": {
+    "audio_only": false,
+    "text_only": false,
+    "blended": true,
+    "blended_text_weight": 0.01
+  },
+  "resolved_plan": {
+    "run_audio_conditioned": true,
+    "run_text_conditioned": true,
+    "run_audio_text_conditioned": true
+  },
+  "output_dir": "/Users/sanch/workspace/tokensynth-test/artifacts/3_dreamy_diff_weight",
+  "outputs": {
+    "audio_conditioned": {
+      "output": "/Users/sanch/workspace/tokensynth-test/artifacts/3_dreamy_diff_weight/audio_conditioned.wav",
+      "token_shape": [
+        1,
+        431,
+        9
+      ],
+      "sample_rate": 16000,
+      "exists": true
+    },
+    "text_conditioned": {
+      "output": "/Users/sanch/workspace/tokensynth-test/artifacts/3_dreamy_diff_weight/text_conditioned.wav",
+      "token_shape": [
+        1,
+        431,
+        9
+      ],
+      "sample_rate": 16000,
+      "exists": true
+    },
+    "audio_text_conditioned": {
+      "output": "/Users/sanch/workspace/tokensynth-test/artifacts/3_dreamy_diff_weight/audio_text_conditioned.wav",
+      "token_shape": [
+        1,
+        431,
+        9
+      ],
+      "sample_rate": 16000,
+      "exists": true
+    }
+  }
+}

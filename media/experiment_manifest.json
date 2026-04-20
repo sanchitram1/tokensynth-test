@@ -1,0 +1,29 @@
+[
+  {
+    "experiment": "TokenSynth bassline from MIDI + reference audio",
+    "conditioning": "audio",
+    "midi": "media/bass_midi.mid",
+    "reference_audio": "media/reference_bass.wav",
+    "text_prompt": null,
+    "output": "media/kalimba_bass_tokensynth_audio.wav",
+    "exists": true
+  },
+  {
+    "experiment": "TokenSynth bassline from MIDI + text prompt",
+    "conditioning": "text",
+    "midi": "media/bass_midi.mid",
+    "reference_audio": null,
+    "text_prompt": "warm smooth LoFi bass, dry, mellow attack",
+    "output": "media/kalimba_bass_tokensynth_text.wav",
+    "exists": true
+  },
+  {
+    "experiment": "Logic baseline from same MIDI",
+    "conditioning": "logic baseline",
+    "midi": "media/bass_midi.mid",
+    "reference_audio": null,
+    "text_prompt": null,
+    "output": "media/kalimba_bass_logic_baseline.wav",
+    "exists": true
+  }
+]

@@ -1,7 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "tokensynth-test"
+name = "gen"
 version = "0.1.0"
-description = "Add your description here"
+description = "An experiment on sample generation using tokensynth"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -9,8 +13,14 @@ dependencies = [
     "torchaudio>=2.5,<2.6",
 ]
 
+[tool.setuptools]
+py-modules = ["gen"]
+
 [dependency-groups]
 dev = [
     "pytest>=9.0.3",
     "pytest-cov>=7.1.0",
 ]
+
+[project.scripts]
+gen = "gen:main"

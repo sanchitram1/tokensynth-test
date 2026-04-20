@@ -758,6 +758,33 @@ wheels = [
 ]
 
 [[package]]
+name = "gen"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "tokensynth" },
+    { name = "torchaudio" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+    { name = "pytest-cov" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "tokensynth", specifier = ">=0.0.4" },
+    { name = "torchaudio", specifier = ">=2.5,<2.6" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "pytest", specifier = ">=9.0.3" },
+    { name = "pytest-cov", specifier = ">=7.1.0" },
+]
+
+[[package]]
 name = "gitdb"
 version = "4.0.12"
 source = { registry = "https://pypi.org/simple" }
@@ -2744,33 +2771,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/8e/7c/ff28a9e371ba0c1bfcff83bd566f1892abb9f8d97c27615852c42b7cee50/tokensynth-0.0.4.tar.gz", hash = "sha256:ec3d382fca796bf79e43ef278a124ed9888aa0d884a6cd84fac85e9734dbcc95", size = 12275, upload-time = "2025-05-16T08:29:18.239Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/90/6d/558b130d464891b38690184970ac2990140eb9ff37b50ee4925b61f687ec/tokensynth-0.0.4-py3-none-any.whl", hash = "sha256:991d893e8e995829a752b034c48dba17fe07c152fac9cb40665c1e63bf48fabd", size = 12891, upload-time = "2025-05-16T08:29:16.932Z" },
-]
-
-[[package]]
-name = "tokensynth-test"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "tokensynth" },
-    { name = "torchaudio" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "pytest" },
-    { name = "pytest-cov" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "tokensynth", specifier = ">=0.0.4" },
-    { name = "torchaudio", specifier = ">=2.5,<2.6" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "pytest", specifier = ">=9.0.3" },
-    { name = "pytest-cov", specifier = ">=7.1.0" },
 ]
 
 [[package]]
